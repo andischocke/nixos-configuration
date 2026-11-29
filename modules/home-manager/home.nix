@@ -2,7 +2,7 @@
   flake.homeModules.home = {
     home = {
       homeDirectory = "/home/andreas";
-      stateVersion = "27.05";
+      stateVersion = "26.11";
       username = "andreas";
     };
     programs.home-manager.enable = true;
