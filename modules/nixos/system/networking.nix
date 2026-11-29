@@ -28,6 +28,7 @@
               wifi-security = {
                 auth-alg = "open";
                 key-mgmt = "wpa-psk";
+                psk-flags = 1;
               };
             };
           };
@@ -39,6 +40,7 @@
                 matchId = "Coop";
                 matchType = "wifi";
                 matchSetting = "wifi-security";
+                trim = true;
               }
             ];
           };
