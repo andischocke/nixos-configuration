@@ -14,7 +14,10 @@
       ];
 
       settings = {
-        buffer_editor = "hx";
+        buffer_editor = [
+          "hx"
+          "{file}:{line}:{col}"
+        ];
 
         completions = {
           algorithm = "fuzzy";
