@@ -38,8 +38,8 @@
                 file = "/etc/NetworkManager/secrets/Coop";
                 key = "psk";
                 matchId = "Coop";
-                matchType = "wifi";
-                matchSetting = "wifi-security";
+                matchType = "802-11-wireless";
+                matchSetting = "802-11-wireless-security";
                 trim = true;
               }
             ];
