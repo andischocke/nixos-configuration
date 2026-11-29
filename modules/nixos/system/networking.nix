@@ -28,21 +28,9 @@
               wifi-security = {
                 auth-alg = "open";
                 key-mgmt = "wpa-psk";
-                psk-flags = 1;
+                psk = "1234567890";
               };
             };
-          };
-          secrets = {
-            entries = [
-              {
-                file = "/etc/NetworkManager/secrets/Coop";
-                key = "psk";
-                matchId = "Coop";
-                matchType = "802-11-wireless";
-                matchSetting = "802-11-wireless-security";
-                trim = true;
-              }
-            ];
           };
         };
 
