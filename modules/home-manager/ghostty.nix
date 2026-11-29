@@ -1,5 +1,5 @@
 {
-  flake.homeModules.terminal =
+  flake.homeModules.ghostty =
     { pkgs, ... }:
 
     {

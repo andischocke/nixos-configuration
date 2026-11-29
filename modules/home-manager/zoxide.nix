@@ -1,9 +1,10 @@
 {
-  flake.nixosModules.configuration = {
+  flake.homeModules.zoxide = {
     programs.zoxide = {
       enable = true;
+      enableNushellIntegration = true;
       
-      flags = [
+      options = [
         "--cmd=cd"
       ];
     };
