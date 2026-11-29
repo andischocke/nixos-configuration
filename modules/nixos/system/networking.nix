@@ -49,7 +49,7 @@
         logLevel = "WARN";
 
         wifi = {
-          backend = "iwd";
+          backend = "wpa_supplicant";
           macAddress = "preserve";
           scanRandMacAddress = true;
         };
