@@ -25,7 +25,6 @@
             self.homeModules.nushell
             self.homeModules.starship
             self.homeModules.television
-            self.homeModules.terminal
             self.homeModules.zed-editor
             self.homeModules.zoxide
           ];
