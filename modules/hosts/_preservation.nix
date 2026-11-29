@@ -4,7 +4,6 @@
 
     preserveAt."/persistent" = {
       directories = [
-        "/etc/NetworkManager/secrets"
         "/etc/ssh"
         "/var/lib/bluetooth"
         "/var/lib/systemd/timers"
