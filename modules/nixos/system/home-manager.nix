@@ -18,7 +18,6 @@
         users.andreas = {
           imports = [
             self.homeModules.ghostty
-            self.homeModules.helix
             self.homeModules.herdr
             self.homeModules.home
             self.homeModules.nushell
