@@ -17,6 +17,7 @@
       self.nixosModules.configuration
       self.nixosModules.hardware
       self.nixosModules.home-manager
+      self.nixosModules.security
     ];
   };
 }
