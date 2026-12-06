@@ -1,6 +1,6 @@
 {
-  flake.nixosModules.security.rtkit = {
-    security.rtkit = {
+  flake.nixosModules.security = {
+    rtkit = {
       enable = true;
     };
   };
