@@ -1,7 +1,6 @@
-{ inputs, ... }:
 {
   flake.nixosModules.configuration =
-    { pkgs, ... }:
+    { inputs, pkgs, ... }:
     {
       environment.systemPackages = [
         (inputs.nix-wrapper-modules.wrappers.helix.wrap {
