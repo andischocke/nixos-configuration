@@ -3,7 +3,7 @@
     programs.noctalia = {
       enable = true;
 
-      recommendedPackages = {
+      recommendedServices = {
         enable = true;
       };
 
